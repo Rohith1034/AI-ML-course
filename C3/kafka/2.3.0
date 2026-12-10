@@ -1,0 +1,6 @@
+Collecting confluent-kafka
+  Downloading confluent_kafka-2.15.1-cp312-cp312-win_amd64.whl.metadata (34 kB)
+Downloading confluent_kafka-2.15.1-cp312-cp312-win_amd64.whl (4.6 MB)
+   ---------------------------------------- 0.0/4.6 MB ? eta -:--:--   ---------------------- ----------------- 2.6/4.6 MB 16.7 MB/s eta 0:00:01   ---------------------------------------- 4.6/4.6 MB 13.1 MB/s eta 0:00:00
+Installing collected packages: confluent-kafka
+Successfully installed confluent-kafka-2.15.1

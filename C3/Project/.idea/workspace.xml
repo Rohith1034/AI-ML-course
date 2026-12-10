@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="BackgroundAgentGlobalSettings">
+    <option name="selectedModelId" value="auto" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="f05b4a62-5be4-4535-bc22-c029192c45da" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="CopilotPersistence">
+    <persistenceIdMap>
+      <entry key="_C:/Users/rohit/Desktop/AI-ML course/C3/Project" value="3KQIA6QcQynyc2gv6hsn9Dd9BvT" />
+    </persistenceIdMap>
+  </component>
+  <component name="EmbeddingIndexingInfo">
+    <option name="cachedIndexableFilesCount" value="11" />
+  </component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0000000000000193" />
+      <entry key="MS500" value="1.0018072352110114" />
+      <entry key="S2" value="1.2061834364004875" />
+      <entry key="S5" value="1.5333901673878798" />
+      <entry key="S10" value="1.7855470306913857" />
+      <entry key="S30" value="2.506276869762463" />
+      <entry key="S60" value="3.1118969187843843" />
+      <entry key="M2" value="4.520565252869747" />
+      <entry key="M5" value="10.818651481230075" />
+      <entry key="M10" value="21.471572994900736" />
+      <entry key="M15" value="30.207251042367233" />
+      <entry key="M30" value="46.88795862996595" />
+      <entry key="H1" value="64.30041573889721" />
+      <entry key="H2" value="92.29971306145453" />
+      <entry key="H4" value="161.98453436129245" />
+      <entry key="D1" value="737.6052864153507" />
+      <entry key="W1" value="1449.3934531636478" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="1.2458640295332912E-149" />
+      <entry key="S2" value="7.546047612592733E-38" />
+      <entry key="S5" value="2.0501405341581286E-15" />
+      <entry key="S10" value="6.350308200345551E-8" />
+      <entry key="S30" value="0.006332494686705234" />
+      <entry key="S60" value="0.11671578363991274" />
+      <entry key="M2" value="0.5645433639512216" />
+      <entry key="M5" value="1.7823140897032348" />
+      <entry key="M10" value="3.2187751359122436" />
+      <entry key="M15" value="4.356888688022427" />
+      <entry key="M30" value="7.300329764802629" />
+      <entry key="H1" value="13.375438331885602" />
+      <entry key="H2" value="25.947046707778618" />
+      <entry key="H4" value="50.962854368557245" />
+      <entry key="D1" value="293.61077890761504" />
+      <entry key="W1" value="645.1244526033661" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.9395227492140298" />
+      <entry key="MS500" value="0.9893832159151839" />
+      <entry key="S2" value="1.202355793158753" />
+      <entry key="S5" value="1.5314042026354495" />
+      <entry key="S10" value="1.7843711959220068" />
+      <entry key="S30" value="2.5116485856198203" />
+      <entry key="S60" value="3.2235786710182666" />
+      <entry key="M2" value="5.064793893040685" />
+      <entry key="M5" value="12.557483856368727" />
+      <entry key="M10" value="24.638864512189134" />
+      <entry key="M15" value="34.51331727180794" />
+      <entry key="M30" value="54.14643298394084" />
+      <entry key="H1" value="77.64516069387501" />
+      <entry key="H2" value="118.22424740403059" />
+      <entry key="H4" value="212.93009774551254" />
+      <entry key="D1" value="1031.204693408212" />
+      <entry key="W1" value="2094.5144281097646" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 4,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3KNWgvfGLg2C0eYJI1erUYw4ZEs" />
+  <component name="ProjectSessionTemplates">
+    <option name="panelTemplate">
+      <template>
+        <option name="modeId" value="Agent" />
+        <option name="model">
+          <model>
+            <option name="modelType" value="builtin_id" />
+            <option name="modelValue" value="auto" />
+          </model>
+        </option>
+        <option name="targetType" value="BACKGROUND" />
+        <option name="worktreeMode" value="WORKSPACE" />
+      </template>
+    </option>
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
+    &quot;copilot.chat.legacySessionMetadata.migrated&quot;: &quot;true&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/rohit/Desktop/AI-ML course/C3/Project&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\rohit\Desktop\AI-ML course\C3\Project" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration name="main" type="PythonConfigurationType" factoryName="Python" nameIsGenerated="true">
+      <module name="Project" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/main.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-c59985aa861c-c2ffad84badb-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-261.24374.152" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="f05b4a62-5be4-4535-bc22-c029192c45da" name="Changes" comment="" />
+      <created>1791398621097</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1791398621097</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>

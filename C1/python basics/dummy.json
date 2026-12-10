@@ -1,0 +1,12 @@
+{
+  "rohith": {
+    "name": "Rohith",
+    "age": 22,
+    "sex": "Male"
+  },
+  "pavan": {
+    "name": "Pavan Teja",
+    "age": 22,
+    "sex": "Male"
+  }
+}
